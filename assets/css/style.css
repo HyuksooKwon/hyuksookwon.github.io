@@ -98,11 +98,6 @@ body {
   text-align: center;
 }
 
-.profile-link {
-  display: block;
-  text-decoration: none;
-}
-
 .profile-frame {
   position: relative;
   width: 202px;
